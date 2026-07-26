@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヒマ潰しの天才</title>
+<meta name="description" content="Androidアプリを開発しています。">
+<style>
+  :root { color-scheme: light dark; --brand: #4FC3F7; --ink: #0c3a4d; --sub: #4a6572; --bg: #f5fbff; --card: #fff; --line: rgba(79,195,247,.35); }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6eef2; --sub: #a8bcc6; --bg: #12181c; --card: #1b2227; --line: rgba(79,195,247,.25); }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
+  h1 { font-size: 1.9rem; margin: 0 0 .3rem; }
+  .tagline { color: var(--sub); margin: 0 0 3rem; }
+  h2 { font-size: 1.15rem; margin-top: 3rem; }
+  .app {
+    display: flex; gap: 1.1rem; align-items: center; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 1.1rem 1.3rem; margin-top: 1rem;
+  }
+  .app img { width: 68px; height: 68px; border-radius: 16px; flex-shrink: 0; }
+  .app h3 { margin: 0 0 .2rem; font-size: 1.05rem; }
+  .app p { margin: 0; color: var(--sub); font-size: .92rem; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid rgba(128,150,160,.3); font-size: .9rem; color: var(--sub); }
+  a { color: #0284b0; }
+  @media (prefers-color-scheme: dark) { a { color: var(--brand); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>ヒマ潰しの天才</h1>
+  <p class="tagline">Androidアプリを開発しています。</p>
+
+  <h2>アプリ</h2>
+
+  <!-- アプリを追加するときは、このブロックを複製して
+       <app-id>/ ディレクトリを作る（index.html と privacy.html を置く） -->
+  <a class="app" href="routinezero/">
+    <img src="routinezero/icon.png" alt="RoutineZero">
+    <div>
+      <h3>RoutineZero</h3>
+      <p>サボり表示のない習慣アプリ。通知とウィジェットから、開かずに完了。</p>
+    </div>
+  </a>
+
+  <h2>お問い合わせ</h2>
+  <p>funny.jackpod@gmail.com</p>
+
+  <footer>
+    <p>© ヒマ潰しの天才</p>
+  </footer>
+
+</div>
+</body>
+</html>

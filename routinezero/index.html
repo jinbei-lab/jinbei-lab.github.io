@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoutineZero — サボり表示のない習慣アプリ</title>
+<meta name="description" content="通知とホーム画面ウィジェットから、アプリを開かずに習慣を完了できるAndroidアプリ。サボり表示も連続記録もありません。">
+<style>
+  :root { color-scheme: light dark; --brand: #4FC3F7; --ink: #0c3a4d; --sub: #4a6572; --bg: #f5fbff; --card: #fff; --line: rgba(79,195,247,.35); }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6eef2; --sub: #a8bcc6; --bg: #12181c; --card: #1b2227; --line: rgba(79,195,247,.25); }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.25rem 5rem; }
+  .back { font-size: .9rem; }
+  header { text-align: center; margin: 2rem 0 3rem; }
+  .icon { width: 104px; height: 104px; border-radius: 24px; display: block; margin: 0 auto 1.2rem; }
+  h1 { font-size: 2rem; margin: 0 0 .4rem; }
+  .tagline { color: var(--sub); margin: 0; font-size: 1.05rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.6rem; }
+  .cards { display: grid; gap: 1rem; margin-top: 1.2rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.3rem; }
+  .card h3 { margin: 0 0 .3rem; font-size: 1rem; }
+  .card p { margin: 0; color: var(--sub); font-size: .95rem; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid rgba(128,150,160,.3); font-size: .9rem; color: var(--sub); }
+  a { color: #0284b0; }
+  @media (prefers-color-scheme: dark) { a { color: var(--brand); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="back"><a href="../">← アプリ一覧</a></p>
+
+  <header>
+    <img class="icon" src="icon.png" alt="RoutineZero">
+    <h1>RoutineZero</h1>
+    <p class="tagline">サボり表示のない習慣アプリ</p>
+  </header>
+
+  <p>
+    習慣化アプリ、続きませんでしたか？<br>
+    記録が途切れて、開くのが気まずくなって、そのまま削除。
+    RoutineZero は、その「気まずさ」そのものを設計から取り除きました。
+  </p>
+
+  <h2>特徴</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>サボり表示は、ありません</h3>
+      <p>過去の未達成は記録しません。連続記録も数えません。見えるのは「今日やること」と「今月の達成率」だけです。</p>
+    </div>
+    <div class="card">
+      <h3>アプリを開かなくていい</h3>
+      <p>通知の「完了」をタップするだけ。ホーム画面ウィジェットからも、そのまま完了できます。</p>
+    </div>
+    <div class="card">
+      <h3>30秒で始められる</h3>
+      <p>タイトル・時刻・繰り返しを選ぶだけ。登録数に上限はありません。データは端末内にのみ保存され、アカウント登録は不要です。</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>
+      <a href="privacy.html">プライバシーポリシー</a> ・ <a href="../">アプリ一覧</a><br>
+      © ヒマ潰しの天才
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
